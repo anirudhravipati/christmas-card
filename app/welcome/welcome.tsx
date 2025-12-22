@@ -48,12 +48,7 @@ export function Welcome() {
             <Suspense fallback={<Loader />}>
               <SceneObjects />
             </Suspense>
-            {/* <Lights /> */}
-            <Environment
-              background={false}
-              environmentIntensity={0.75}
-              preset="dawn"
-            />
+            <Lights />
             <EffectComposer>
               <Bloom
                 intensity={1.0} // The bloom intensity.
@@ -145,13 +140,14 @@ function Lights() {
   );
   return (
     <>
-      <pointLight position={[0, -2, 0]} intensity={5} color={"#FFFFFF"} />
-      <pointLight
-        ref={pointLightHelper}
-        position={[0, 2, 0]}
-        intensity={10}
-        color={"#FFB300"}
+      <Environment
+        background={false}
+        environmentIntensity={0.9}
+        preset="dawn"
+        environmentRotation={new Euler(0, Date.now() % (Math.PI * 2), 0)}
       />
+      {/* <pointLight position={[0, -2, 0]} intensity={5} color={"#FFFFFF"} /> */}
+      <pointLight position={[0, 2, 0]} intensity={7} color={"#FFB300"} />
     </>
   );
 }
