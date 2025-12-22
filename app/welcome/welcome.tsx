@@ -133,16 +133,15 @@ export function Welcome() {
       </div>
 
       <p className="absolute right-2 bottom-2 text-[8pt] opacity-15 hover:opacity-100 bg-rose-800 text-rose-100">
-        "Cicle infància de Crist" (https://skfb.ly/oIIWt) by Giravolt is
-        licensed under Creative Commons Attribution
-        (http://creativecommons.org/licenses/by/4.0/).
+        "Cicle infància de Crist" by Giravolt is licensed under Creative Commons
+        Attribution (http://creativecommons.org/licenses/by/4.0/).
       </p>
     </main>
   );
 }
 
 function Lights() {
-  const pointLightHelper = useRef<PointLight>();
+  const pointLightHelper = useRef<PointLight>(null!);
   useHelper(
     pointLightHelper.current && pointLightHelper,
     PointLightHelper,
