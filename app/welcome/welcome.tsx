@@ -64,12 +64,14 @@ export function Welcome() {
             </EffectComposer>
           </Canvas>
         </div>
-        <div className="w-full md:max-w-1/2 flex flex-col gap-2 items-center justify-center ">
-          <p className="font-playfair-display text-6xl">Merry Christmas!</p>
-          <p className="font-playfair-display text-4xl">
+        <div className="w-full md:max-w-1/2 p-4 flex flex-col gap-2 items-center justify-center ">
+          <p className="font-playfair-display text-6xl text-center">
+            Merry Christmas Woody!
+          </p>
+          <p className="font-playfair-display text-4xl text-center">
             to you and your family!
           </p>
-          <p className="font-playfair-display text-sm ">
+          <p className="font-playfair-display text-sm text-center">
             Best wishes from Aniruddh
           </p>
 
