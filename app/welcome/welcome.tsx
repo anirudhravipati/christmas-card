@@ -95,15 +95,9 @@ export function Welcome() {
                     {" "}
                     Monastery of Saint Cugat
                   </a>
-                  , built in a Gothic{" "}
-                  <a
-                    className="underline underline-offset-4"
-                    href="https://en.wikipedia.org/wiki/Romanesque_architecture"
-                  >
-                    Romanesque
-                  </a>{" "}
-                  style. The monastery is famed for its expansive cloister
-                  consisting of 144 unique capitals (like this one)
+                  , built in a Gothic Romanesque style. The monastery is famed
+                  for its expansive cloister consisting of 144 unique capitals
+                  (like this one)
                 </p>
                 <img
                   src="/Monestir_Sant_Cugat_c1.jpg"
@@ -115,17 +109,16 @@ export function Welcome() {
             <Accordion.Item value="item-2" className="border-b border-rose-700">
               <Accordion.Header>
                 <Accordion.Trigger className="flex justify-between items-center w-full py-4 text-left hover:text-rose-300 transition-colors">
-                  <span>Look closer</span>
+                  <span>A game for you!</span>
                   <span className="text-xs">▼</span>
                 </Accordion.Trigger>
               </Accordion.Header>
               <Accordion.Content className="pb-4 text-sm text-rose-200">
-                Here's a game for you! Can you identify the 3 scenes of
-                Christmas : The Annunciation to the Virgin Mary by the archangel
-                Gabriel, the Nativity and the Epiphany of the Magi. 2 of the
-                faces of this captial contain the scene of the Epiphany of the
-                Magi and the other scene showing Melchior (one of the Magi)
-                gifting the baby Jesus Christ.
+                Can you identify the 3 scenes of Christmas : The Annunciation to
+                the Virgin Mary by the archangel Gabriel, the Nativity and the
+                Epiphany of the Magi. 2 of the faces of this captial contain the
+                scene of the Epiphany of the Magi and the other scene showing
+                Melchior (one of the Magi) gifting the baby Jesus Christ.
               </Accordion.Content>
             </Accordion.Item>
           </Accordion.Root>
